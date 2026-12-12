@@ -1,0 +1,633 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<Perguntas>
+	<Pergunta id="1" tema="Desporto" nivel="1">
+		<Texto>Quantos jogadores tem uma equipa de futebol em campo?</Texto>
+		<Resposta correta="false">9</Resposta>
+		<Resposta correta="true">11</Resposta>
+		<Resposta correta="false">10</Resposta>
+		<Resposta correta="false">12</Resposta>
+	</Pergunta>
+	<Pergunta id="2" tema="Desporto" nivel="1">
+		<Texto>Em que desporto se utiliza uma raquete e uma rede?</Texto>
+		<Resposta correta="false">Futebol</Resposta>
+		<Resposta correta="false">Boxe</Resposta>
+		<Resposta correta="false">Atletismo</Resposta>
+		<Resposta correta="true">Ténis</Resposta>
+	</Pergunta>
+	<Pergunta id="3" tema="Desporto" nivel="1">
+		<Texto>Qual é a cor do cartão de expulsão no futebol?</Texto>
+		<Resposta correta="true">Vermelho</Resposta>
+		<Resposta correta="false">Azul</Resposta>
+		<Resposta correta="false">Verde</Resposta>
+		<Resposta correta="false">Amarelo</Resposta>
+	</Pergunta>
+	<Pergunta id="4" tema="Desporto" nivel="1">
+		<Texto>Quantos anéis tem o símbolo olímpico?</Texto>
+		<Resposta correta="false">6</Resposta>
+		<Resposta correta="false">7</Resposta>
+		<Resposta correta="false">4</Resposta>
+		<Resposta correta="true">5</Resposta>
+	</Pergunta>
+	<Pergunta id="5" tema="Desporto" nivel="1">
+		<Texto>Em que desporto se marca um cesto?</Texto>
+		<Resposta correta="true">Basquetebol</Resposta>
+		<Resposta correta="false">Andebol</Resposta>
+		<Resposta correta="false">Natação</Resposta>
+		<Resposta correta="false">Râguebi</Resposta>
+	</Pergunta>
+	<Pergunta id="6" tema="Desporto" nivel="1">
+		<Texto>Qual é a nacionalidade de Cristiano Ronaldo?</Texto>
+		<Resposta correta="false">Espanhola</Resposta>
+		<Resposta correta="true">Portuguesa</Resposta>
+		<Resposta correta="false">Francesa</Resposta>
+		<Resposta correta="false">Italiana</Resposta>
+	</Pergunta>
+	<Pergunta id="7" tema="Desporto" nivel="1">
+		<Texto>Em que desporto se disputa o Tour de France?</Texto>
+		<Resposta correta="false">Natação</Resposta>
+		<Resposta correta="false">Remo</Resposta>
+		<Resposta correta="true">Ciclismo</Resposta>
+		<Resposta correta="false">Atletismo</Resposta>
+	</Pergunta>
+	<Pergunta id="8" tema="Desporto" nivel="1">
+		<Texto>Quantos minutos tem uma parte regulamentar de futebol?</Texto>
+		<Resposta correta="false">40</Resposta>
+		<Resposta correta="true">45</Resposta>
+		<Resposta correta="false">30</Resposta>
+		<Resposta correta="false">60</Resposta>
+	</Pergunta>
+	<Pergunta id="9" tema="Desporto" nivel="1">
+		<Texto>Em que desporto se utiliza um taco para acertar numa bola até ao buraco?</Texto>
+		<Resposta correta="false">Voleibol</Resposta>
+		<Resposta correta="true">Golfe</Resposta>
+		<Resposta correta="false">Judo</Resposta>
+		<Resposta correta="false">Atletismo</Resposta>
+	</Pergunta>
+	<Pergunta id="10" tema="Desporto" nivel="1">
+		<Texto>Em que desporto se disputa Wimbledon?</Texto>
+		<Resposta correta="true">Ténis</Resposta>
+		<Resposta correta="false">Boxe</Resposta>
+		<Resposta correta="false">Surf</Resposta>
+		<Resposta correta="false">Remo</Resposta>
+	</Pergunta>
+	<Pergunta id="11" tema="Desporto" nivel="2">
+		<Texto>Em que ano Portugal venceu o Euro de futebol masculino pela primeira vez?</Texto>
+		<Resposta correta="false">2004</Resposta>
+		<Resposta correta="false">2008</Resposta>
+		<Resposta correta="false">2020</Resposta>
+		<Resposta correta="true">2016</Resposta>
+	</Pergunta>
+	<Pergunta id="12" tema="Desporto" nivel="2">
+		<Texto>Quantos jogadores de cada equipa estão em campo no voleibol de pavilhão?</Texto>
+		<Resposta correta="true">6</Resposta>
+		<Resposta correta="false">8</Resposta>
+		<Resposta correta="false">7</Resposta>
+		<Resposta correta="false">5</Resposta>
+	</Pergunta>
+	<Pergunta id="13" tema="Desporto" nivel="2">
+		<Texto>Qual é a distância oficial de uma maratona?</Texto>
+		<Resposta correta="true">42,195 km</Resposta>
+		<Resposta correta="false">40 km</Resposta>
+		<Resposta correta="false">41 km</Resposta>
+		<Resposta correta="false">45 km</Resposta>
+	</Pergunta>
+	<Pergunta id="14" tema="Desporto" nivel="2">
+		<Texto>Que país venceu o Mundial masculino de futebol de 2010?</Texto>
+		<Resposta correta="false">Brasil</Resposta>
+		<Resposta correta="true">Espanha</Resposta>
+		<Resposta correta="false">Alemanha</Resposta>
+		<Resposta correta="false">Países Baixos</Resposta>
+	</Pergunta>
+	<Pergunta id="15" tema="Desporto" nivel="2">
+		<Texto>Quantos pontos vale um lance livre no basquetebol?</Texto>
+		<Resposta correta="false">3</Resposta>
+		<Resposta correta="false">2</Resposta>
+		<Resposta correta="false">4</Resposta>
+		<Resposta correta="true">1</Resposta>
+	</Pergunta>
+	<Pergunta id="16" tema="Desporto" nivel="2">
+		<Texto>Em que cidade decorreram os Jogos Olímpicos de Verão de 2004?</Texto>
+		<Resposta correta="false">Londres</Resposta>
+		<Resposta correta="true">Atenas</Resposta>
+		<Resposta correta="false">Paris</Resposta>
+		<Resposta correta="false">Roma</Resposta>
+	</Pergunta>
+	<Pergunta id="17" tema="Desporto" nivel="2">
+		<Texto>Qual é a modalidade de Michael Phelps?</Texto>
+		<Resposta correta="false">Remo</Resposta>
+		<Resposta correta="false">Ciclismo</Resposta>
+		<Resposta correta="false">Atletismo</Resposta>
+		<Resposta correta="true">Natação</Resposta>
+	</Pergunta>
+	<Pergunta id="18" tema="Desporto" nivel="2">
+		<Texto>Quantos jogadores tem uma equipa de andebol em campo?</Texto>
+		<Resposta correta="false">6</Resposta>
+		<Resposta correta="false">8</Resposta>
+		<Resposta correta="true">7</Resposta>
+		<Resposta correta="false">9</Resposta>
+	</Pergunta>
+	<Pergunta id="19" tema="Desporto" nivel="2">
+		<Texto>Em que país nasceu Ayrton Senna?</Texto>
+		<Resposta correta="false">Portugal</Resposta>
+		<Resposta correta="true">Brasil</Resposta>
+		<Resposta correta="false">Argentina</Resposta>
+		<Resposta correta="false">México</Resposta>
+	</Pergunta>
+	<Pergunta id="20" tema="Desporto" nivel="2">
+		<Texto>Qual é o nome do troféu atribuído ao vencedor da final da NFL?</Texto>
+		<Resposta correta="false">Stanley Cup</Resposta>
+		<Resposta correta="false">Davis Cup</Resposta>
+		<Resposta correta="false">Larry O’Brien</Resposta>
+		<Resposta correta="true">Vince Lombardi</Resposta>
+	</Pergunta>
+	<Pergunta id="21" tema="Desporto" nivel="3">
+		<Texto>Em que ano se realizaram os primeiros Jogos Olímpicos modernos?</Texto>
+		<Resposta correta="false">1888</Resposta>
+		<Resposta correta="false">1900</Resposta>
+		<Resposta correta="true">1896</Resposta>
+		<Resposta correta="false">1912</Resposta>
+	</Pergunta>
+	<Pergunta id="22" tema="Desporto" nivel="3">
+		<Texto>Quem venceu a primeira edição do Mundial masculino de futebol?</Texto>
+		<Resposta correta="false">Itália</Resposta>
+		<Resposta correta="false">Brasil</Resposta>
+		<Resposta correta="true">Uruguai</Resposta>
+		<Resposta correta="false">Argentina</Resposta>
+	</Pergunta>
+	<Pergunta id="23" tema="Desporto" nivel="3">
+		<Texto>Qual é a distância entre as barreiras nos 110 metros barreiras masculinos?</Texto>
+		<Resposta correta="false">8,50 m</Resposta>
+		<Resposta correta="false">9,50 m</Resposta>
+		<Resposta correta="true">9,14 m</Resposta>
+		<Resposta correta="false">10 m</Resposta>
+	</Pergunta>
+	<Pergunta id="24" tema="Desporto" nivel="3">
+		<Texto>Quantas provas compõem um decatlo?</Texto>
+		<Resposta correta="false">9</Resposta>
+		<Resposta correta="false">12</Resposta>
+		<Resposta correta="true">10</Resposta>
+		<Resposta correta="false">8</Resposta>
+	</Pergunta>
+	<Pergunta id="25" tema="Desporto" nivel="3">
+		<Texto>Em que ano Rosa Mota ganhou ouro olímpico na maratona?</Texto>
+		<Resposta correta="false">1984</Resposta>
+		<Resposta correta="false">1992</Resposta>
+		<Resposta correta="true">1988</Resposta>
+		<Resposta correta="false">1996</Resposta>
+	</Pergunta>
+	<Pergunta id="26" tema="Desporto" nivel="3">
+		<Texto>Que país venceu o primeiro Mundial masculino de râguebi, em 1987?</Texto>
+		<Resposta correta="true">Nova Zelândia</Resposta>
+		<Resposta correta="false">Inglaterra</Resposta>
+		<Resposta correta="false">França</Resposta>
+		<Resposta correta="false">Austrália</Resposta>
+	</Pergunta>
+	<Pergunta id="27" tema="Desporto" nivel="3">
+		<Texto>Qual é a pontuação máxima de uma tacada normal completa no snooker, sem bola livre?</Texto>
+		<Resposta correta="false">150</Resposta>
+		<Resposta correta="true">147</Resposta>
+		<Resposta correta="false">140</Resposta>
+		<Resposta correta="false">155</Resposta>
+	</Pergunta>
+	<Pergunta id="28" tema="Desporto" nivel="3">
+		<Texto>Em que cidade se realizaram os Jogos Olímpicos de Verão de 1992?</Texto>
+		<Resposta correta="false">Sevilha</Resposta>
+		<Resposta correta="true">Barcelona</Resposta>
+		<Resposta correta="false">Valência</Resposta>
+		<Resposta correta="false">Madrid</Resposta>
+	</Pergunta>
+	<Pergunta id="29" tema="Desporto" nivel="3">
+		<Texto>Qual foi o primeiro clube português a vencer a Taça dos Clubes Campeões Europeus de futebol?</Texto>
+		<Resposta correta="false">Sporting</Resposta>
+		<Resposta correta="false">Boavista</Resposta>
+		<Resposta correta="false">Porto</Resposta>
+		<Resposta correta="true">Benfica</Resposta>
+	</Pergunta>
+	<Pergunta id="30" tema="Desporto" nivel="3">
+		<Texto>Qual é o comprimento de uma piscina olímpica de competição?</Texto>
+		<Resposta correta="false">25 m</Resposta>
+		<Resposta correta="false">100 m</Resposta>
+		<Resposta correta="true">50 m</Resposta>
+		<Resposta correta="false">75 m</Resposta>
+	</Pergunta>
+	<Pergunta id="31" tema="História" nivel="1">
+		<Texto>Quem foi o primeiro rei de Portugal?</Texto>
+		<Resposta correta="true">D. Afonso Henriques</Resposta>
+		<Resposta correta="false">D. Manuel I</Resposta>
+		<Resposta correta="false">D. Dinis</Resposta>
+		<Resposta correta="false">D. João I</Resposta>
+	</Pergunta>
+	<Pergunta id="32" tema="História" nivel="1">
+		<Texto>Em que país foram construídas as pirâmides de Gizé?</Texto>
+		<Resposta correta="false">México</Resposta>
+		<Resposta correta="false">Grécia</Resposta>
+		<Resposta correta="true">Egito</Resposta>
+		<Resposta correta="false">Itália</Resposta>
+	</Pergunta>
+	<Pergunta id="33" tema="História" nivel="1">
+		<Texto>Em que ano ocorreu a Revolução dos Cravos?</Texto>
+		<Resposta correta="false">1984</Resposta>
+		<Resposta correta="true">1974</Resposta>
+		<Resposta correta="false">1994</Resposta>
+		<Resposta correta="false">1964</Resposta>
+	</Pergunta>
+	<Pergunta id="34" tema="História" nivel="1">
+		<Texto>Quem chegou ao Brasil em 1500 ao comando de uma armada portuguesa?</Texto>
+		<Resposta correta="false">Bartolomeu Dias</Resposta>
+		<Resposta correta="true">Pedro Álvares Cabral</Resposta>
+		<Resposta correta="false">Vasco da Gama</Resposta>
+		<Resposta correta="false">Diogo Cão</Resposta>
+	</Pergunta>
+	<Pergunta id="35" tema="História" nivel="1">
+		<Texto>Em que continente surgiu a civilização romana?</Texto>
+		<Resposta correta="true">Europa</Resposta>
+		<Resposta correta="false">Oceânia</Resposta>
+		<Resposta correta="false">América</Resposta>
+		<Resposta correta="false">Ásia</Resposta>
+	</Pergunta>
+	<Pergunta id="36" tema="História" nivel="1">
+		<Texto>Qual era a capital do Império Romano do Ocidente na sua origem?</Texto>
+		<Resposta correta="false">Paris</Resposta>
+		<Resposta correta="false">Londres</Resposta>
+		<Resposta correta="true">Roma</Resposta>
+		<Resposta correta="false">Lisboa</Resposta>
+	</Pergunta>
+	<Pergunta id="37" tema="História" nivel="1">
+		<Texto>Em que ano terminou a Segunda Guerra Mundial?</Texto>
+		<Resposta correta="false">1939</Resposta>
+		<Resposta correta="true">1945</Resposta>
+		<Resposta correta="false">1944</Resposta>
+		<Resposta correta="false">1950</Resposta>
+	</Pergunta>
+	<Pergunta id="38" tema="História" nivel="1">
+		<Texto>Quem foi o primeiro ser humano a pisar a Lua?</Texto>
+		<Resposta correta="false">Yuri Gagarin</Resposta>
+		<Resposta correta="false">Buzz Aldrin</Resposta>
+		<Resposta correta="true">Neil Armstrong</Resposta>
+		<Resposta correta="false">Michael Collins</Resposta>
+	</Pergunta>
+	<Pergunta id="39" tema="História" nivel="1">
+		<Texto>Que civilização construiu Machu Picchu?</Texto>
+		<Resposta correta="true">Inca</Resposta>
+		<Resposta correta="false">Egípcia</Resposta>
+		<Resposta correta="false">Viking</Resposta>
+		<Resposta correta="false">Romana</Resposta>
+	</Pergunta>
+	<Pergunta id="40" tema="História" nivel="1">
+		<Texto>Em que país começou a Revolução Francesa?</Texto>
+		<Resposta correta="false">Espanha</Resposta>
+		<Resposta correta="false">Itália</Resposta>
+		<Resposta correta="false">Portugal</Resposta>
+		<Resposta correta="true">França</Resposta>
+	</Pergunta>
+	<Pergunta id="41" tema="História" nivel="2">
+		<Texto>Em que ano foi implantada a República Portuguesa?</Texto>
+		<Resposta correta="true">1910</Resposta>
+		<Resposta correta="false">1900</Resposta>
+		<Resposta correta="false">1920</Resposta>
+		<Resposta correta="false">1890</Resposta>
+	</Pergunta>
+	<Pergunta id="42" tema="História" nivel="2">
+		<Texto>Quem comandou a primeira viagem marítima portuguesa à Índia?</Texto>
+		<Resposta correta="false">Pedro Álvares Cabral</Resposta>
+		<Resposta correta="false">Bartolomeu Dias</Resposta>
+		<Resposta correta="true">Vasco da Gama</Resposta>
+		<Resposta correta="false">Fernão de Magalhães</Resposta>
+	</Pergunta>
+	<Pergunta id="43" tema="História" nivel="2">
+		<Texto>Em que ano caiu o Muro de Berlim?</Texto>
+		<Resposta correta="false">1991</Resposta>
+		<Resposta correta="false">1979</Resposta>
+		<Resposta correta="false">1985</Resposta>
+		<Resposta correta="true">1989</Resposta>
+	</Pergunta>
+	<Pergunta id="44" tema="História" nivel="2">
+		<Texto>Qual foi o tratado assinado em 1494 entre Portugal e Castela?</Texto>
+		<Resposta correta="false">Tratado de Versalhes</Resposta>
+		<Resposta correta="true">Tratado de Tordesilhas</Resposta>
+		<Resposta correta="false">Tratado de Lisboa</Resposta>
+		<Resposta correta="false">Tratado de Utrecht</Resposta>
+	</Pergunta>
+	<Pergunta id="45" tema="História" nivel="2">
+		<Texto>Em que ano começou a Primeira Guerra Mundial?</Texto>
+		<Resposta correta="false">1916</Resposta>
+		<Resposta correta="true">1914</Resposta>
+		<Resposta correta="false">1905</Resposta>
+		<Resposta correta="false">1918</Resposta>
+	</Pergunta>
+	<Pergunta id="46" tema="História" nivel="2">
+		<Texto>Quem foi o primeiro imperador romano?</Texto>
+		<Resposta correta="false">Trajano</Resposta>
+		<Resposta correta="false">Calígula</Resposta>
+		<Resposta correta="false">Nero</Resposta>
+		<Resposta correta="true">Augusto</Resposta>
+	</Pergunta>
+	<Pergunta id="47" tema="História" nivel="2">
+		<Texto>Em que ano ocorreu a batalha de Aljubarrota?</Texto>
+		<Resposta correta="false">1325</Resposta>
+		<Resposta correta="false">1415</Resposta>
+		<Resposta correta="false">1498</Resposta>
+		<Resposta correta="true">1385</Resposta>
+	</Pergunta>
+	<Pergunta id="48" tema="História" nivel="2">
+		<Texto>Qual era o nome da cidade conquistada pelos otomanos em 1453?</Texto>
+		<Resposta correta="false">Atenas</Resposta>
+		<Resposta correta="false">Alexandria</Resposta>
+		<Resposta correta="true">Constantinopla</Resposta>
+		<Resposta correta="false">Roma</Resposta>
+	</Pergunta>
+	<Pergunta id="49" tema="História" nivel="2">
+		<Texto>Em que país teve início a Revolução Industrial?</Texto>
+		<Resposta correta="false">Itália</Resposta>
+		<Resposta correta="false">França</Resposta>
+		<Resposta correta="true">Grã-Bretanha</Resposta>
+		<Resposta correta="false">Alemanha</Resposta>
+	</Pergunta>
+	<Pergunta id="50" tema="História" nivel="2">
+		<Texto>Quem liderou a independência da Índia através da resistência não violenta?</Texto>
+		<Resposta correta="false">Winston Churchill</Resposta>
+		<Resposta correta="false">Martin Luther King</Resposta>
+		<Resposta correta="true">Mahatma Gandhi</Resposta>
+		<Resposta correta="false">Nelson Mandela</Resposta>
+	</Pergunta>
+	<Pergunta id="51" tema="História" nivel="3">
+		<Texto>Em que ano foi assinado o Tratado de Zamora?</Texto>
+		<Resposta correta="true">1143</Resposta>
+		<Resposta correta="false">1215</Resposta>
+		<Resposta correta="false">1179</Resposta>
+		<Resposta correta="false">1249</Resposta>
+	</Pergunta>
+	<Pergunta id="52" tema="História" nivel="3">
+		<Texto>Qual foi o papa que emitiu a bula Manifestis Probatum?</Texto>
+		<Resposta correta="false">Urbano II</Resposta>
+		<Resposta correta="false">Inocêncio III</Resposta>
+		<Resposta correta="true">Alexandre III</Resposta>
+		<Resposta correta="false">Gregório VII</Resposta>
+	</Pergunta>
+	<Pergunta id="53" tema="História" nivel="3">
+		<Texto>Em que ano Portugal conquistou Ceuta?</Texto>
+		<Resposta correta="false">1385</Resposta>
+		<Resposta correta="false">1434</Resposta>
+		<Resposta correta="true">1415</Resposta>
+		<Resposta correta="false">1498</Resposta>
+	</Pergunta>
+	<Pergunta id="54" tema="História" nivel="3">
+		<Texto>Que tratado pôs fim à Guerra dos Trinta Anos em 1648?</Texto>
+		<Resposta correta="false">Tratado de Utrecht</Resposta>
+		<Resposta correta="false">Tratado de Versalhes</Resposta>
+		<Resposta correta="true">Paz de Vestefália</Resposta>
+		<Resposta correta="false">Tratado de Paris</Resposta>
+	</Pergunta>
+	<Pergunta id="55" tema="História" nivel="3">
+		<Texto>Quem foi o último imperador bizantino?</Texto>
+		<Resposta correta="false">Teodósio I</Resposta>
+		<Resposta correta="false">Justiniano I</Resposta>
+		<Resposta correta="false">Heráclio</Resposta>
+		<Resposta correta="true">Constantino XI</Resposta>
+	</Pergunta>
+	<Pergunta id="56" tema="História" nivel="3">
+		<Texto>Em que ano ocorreu a Restauração da Independência de Portugal?</Texto>
+		<Resposta correta="false">1668</Resposta>
+		<Resposta correta="true">1640</Resposta>
+		<Resposta correta="false">1700</Resposta>
+		<Resposta correta="false">1580</Resposta>
+	</Pergunta>
+	<Pergunta id="57" tema="História" nivel="3">
+		<Texto>Qual foi a dinastia portuguesa iniciada por D. João I?</Texto>
+		<Resposta correta="true">Avis</Resposta>
+		<Resposta correta="false">Bragança</Resposta>
+		<Resposta correta="false">Borgonha</Resposta>
+		<Resposta correta="false">Filipina</Resposta>
+	</Pergunta>
+	<Pergunta id="58" tema="História" nivel="3">
+		<Texto>Em que ano foi assinada a Magna Carta inglesa?</Texto>
+		<Resposta correta="false">1348</Resposta>
+		<Resposta correta="false">1492</Resposta>
+		<Resposta correta="false">1066</Resposta>
+		<Resposta correta="true">1215</Resposta>
+	</Pergunta>
+	<Pergunta id="59" tema="História" nivel="3">
+		<Texto>Que conferência de 1884-1885 regulou a expansão colonial europeia em África?</Texto>
+		<Resposta correta="false">Congresso de Viena</Resposta>
+		<Resposta correta="true">Conferência de Berlim</Resposta>
+		<Resposta correta="false">Conferência de Yalta</Resposta>
+		<Resposta correta="false">Conferência de Potsdam</Resposta>
+	</Pergunta>
+	<Pergunta id="60" tema="História" nivel="3">
+		<Texto>Quem comandou a expedição que completou a primeira circum-navegação após a morte de Magalhães?</Texto>
+		<Resposta correta="true">Juan Sebastián Elcano</Resposta>
+		<Resposta correta="false">Francis Drake</Resposta>
+		<Resposta correta="false">Vasco da Gama</Resposta>
+		<Resposta correta="false">Cristóvão Colombo</Resposta>
+	</Pergunta>
+	<Pergunta id="61" tema="Cinema" nivel="1">
+		<Texto>Qual é o nome do jovem feiticeiro criado por J. K. Rowling?</Texto>
+		<Resposta correta="false">Percy Jackson</Resposta>
+		<Resposta correta="false">Peter Pan</Resposta>
+		<Resposta correta="false">Frodo</Resposta>
+		<Resposta correta="true">Harry Potter</Resposta>
+	</Pergunta>
+	<Pergunta id="62" tema="Cinema" nivel="1">
+		<Texto>Em que filme de animação aparece o leão Simba?</Texto>
+		<Resposta correta="false">Frozen</Resposta>
+		<Resposta correta="false">Madagáscar</Resposta>
+		<Resposta correta="false">Shrek</Resposta>
+		<Resposta correta="true">O Rei Leão</Resposta>
+	</Pergunta>
+	<Pergunta id="63" tema="Cinema" nivel="1">
+		<Texto>Qual é o nome do ogre verde protagonista de uma saga de animação?</Texto>
+		<Resposta correta="true">Shrek</Resposta>
+		<Resposta correta="false">Sonic</Resposta>
+		<Resposta correta="false">Hulk</Resposta>
+		<Resposta correta="false">Pinoquio</Resposta>
+	</Pergunta>
+	<Pergunta id="64" tema="Cinema" nivel="1">
+		<Texto>Que animal é Nemo no filme À Procura de Nemo?</Texto>
+		<Resposta correta="false">Tubarão</Resposta>
+		<Resposta correta="false">Golfinho</Resposta>
+		<Resposta correta="false">Sardinha</Resposta>
+		<Resposta correta="true">Peixe-palhaço</Resposta>
+	</Pergunta>
+	<Pergunta id="65" tema="Cinema" nivel="1">
+		<Texto>Qual é o nome do cowboy de Toy Story?</Texto>
+		<Resposta correta="false">Rex</Resposta>
+		<Resposta correta="false">Slinky</Resposta>
+		<Resposta correta="false">Buzz</Resposta>
+		<Resposta correta="true">Woody</Resposta>
+	</Pergunta>
+	<Pergunta id="66" tema="Cinema" nivel="1">
+		<Texto>Em que saga cinematográfica aparece Darth Vader?</Texto>
+		<Resposta correta="false">Harry Potter</Resposta>
+		<Resposta correta="true">Star Wars</Resposta>
+		<Resposta correta="false">O Senhor dos Anéis</Resposta>
+		<Resposta correta="false">Matrix</Resposta>
+	</Pergunta>
+	<Pergunta id="67" tema="Cinema" nivel="1">
+		<Texto>Qual é o nome da irmã de Elsa em Frozen?</Texto>
+		<Resposta correta="true">Anna</Resposta>
+		<Resposta correta="false">Bela</Resposta>
+		<Resposta correta="false">Ariel</Resposta>
+		<Resposta correta="false">Rapunzel</Resposta>
+	</Pergunta>
+	<Pergunta id="68" tema="Cinema" nivel="1">
+		<Texto>Quem interpreta Jack no filme Titanic de 1997?</Texto>
+		<Resposta correta="false">Tom Cruise</Resposta>
+		<Resposta correta="false">Johnny Depp</Resposta>
+		<Resposta correta="true">Leonardo DiCaprio</Resposta>
+		<Resposta correta="false">Brad Pitt</Resposta>
+	</Pergunta>
+	<Pergunta id="69" tema="Cinema" nivel="1">
+		<Texto>Qual é o super-herói conhecido como Homem-Aranha?</Texto>
+		<Resposta correta="true">Peter Parker</Resposta>
+		<Resposta correta="false">Tony Stark</Resposta>
+		<Resposta correta="false">Bruce Wayne</Resposta>
+		<Resposta correta="false">Clark Kent</Resposta>
+	</Pergunta>
+	<Pergunta id="70" tema="Cinema" nivel="1">
+		<Texto>Em que filme aparece a personagem Indiana Jones pela primeira vez?</Texto>
+		<Resposta correta="true">Os Salteadores da Arca Perdida</Resposta>
+		<Resposta correta="false">A Última Cruzada</Resposta>
+		<Resposta correta="false">O Templo Perdido</Resposta>
+		<Resposta correta="false">O Reino da Caveira de Cristal</Resposta>
+	</Pergunta>
+	<Pergunta id="71" tema="Cinema" nivel="2">
+		<Texto>Quem realizou Titanic (1997)?</Texto>
+		<Resposta correta="true">James Cameron</Resposta>
+		<Resposta correta="false">Ridley Scott</Resposta>
+		<Resposta correta="false">Christopher Nolan</Resposta>
+		<Resposta correta="false">Steven Spielberg</Resposta>
+	</Pergunta>
+	<Pergunta id="72" tema="Cinema" nivel="2">
+		<Texto>Em que ano estreou o primeiro filme Matrix?</Texto>
+		<Resposta correta="false">2001</Resposta>
+		<Resposta correta="false">1995</Resposta>
+		<Resposta correta="false">2005</Resposta>
+		<Resposta correta="true">1999</Resposta>
+	</Pergunta>
+	<Pergunta id="73" tema="Cinema" nivel="2">
+		<Texto>Quem interpreta Neo em Matrix?</Texto>
+		<Resposta correta="false">Tom Hanks</Resposta>
+		<Resposta correta="false">Brad Pitt</Resposta>
+		<Resposta correta="true">Keanu Reeves</Resposta>
+		<Resposta correta="false">Matt Damon</Resposta>
+	</Pergunta>
+	<Pergunta id="74" tema="Cinema" nivel="2">
+		<Texto>Quem realizou a trilogia cinematográfica O Senhor dos Anéis?</Texto>
+		<Resposta correta="false">Ridley Scott</Resposta>
+		<Resposta correta="true">Peter Jackson</Resposta>
+		<Resposta correta="false">James Cameron</Resposta>
+		<Resposta correta="false">George Lucas</Resposta>
+	</Pergunta>
+	<Pergunta id="75" tema="Cinema" nivel="2">
+		<Texto>Qual foi o primeiro filme de animação de longa-metragem da Pixar?</Texto>
+		<Resposta correta="false">À Procura de Nemo</Resposta>
+		<Resposta correta="false">Carros</Resposta>
+		<Resposta correta="false">Monstros e Companhia</Resposta>
+		<Resposta correta="true">Toy Story</Resposta>
+	</Pergunta>
+	<Pergunta id="76" tema="Cinema" nivel="2">
+		<Texto>Quem realizou Jurassic Park (1993)?</Texto>
+		<Resposta correta="false">Peter Jackson</Resposta>
+		<Resposta correta="true">Steven Spielberg</Resposta>
+		<Resposta correta="false">Tim Burton</Resposta>
+		<Resposta correta="false">James Cameron</Resposta>
+	</Pergunta>
+	<Pergunta id="77" tema="Cinema" nivel="2">
+		<Texto>Qual é o nome da personagem principal de Gladiador (2000)?</Texto>
+		<Resposta correta="false">Lucius</Resposta>
+		<Resposta correta="false">Marcus Aurelius</Resposta>
+		<Resposta correta="false">Commodus</Resposta>
+		<Resposta correta="true">Maximus</Resposta>
+	</Pergunta>
+	<Pergunta id="78" tema="Cinema" nivel="2">
+		<Texto>Quem interpreta o Joker em O Cavaleiro das Trevas (2008)?</Texto>
+		<Resposta correta="true">Heath Ledger</Resposta>
+		<Resposta correta="false">Jared Leto</Resposta>
+		<Resposta correta="false">Joaquin Phoenix</Resposta>
+		<Resposta correta="false">Jack Nicholson</Resposta>
+	</Pergunta>
+	<Pergunta id="79" tema="Cinema" nivel="2">
+		<Texto>Em que país nasceu o realizador Hayao Miyazaki?</Texto>
+		<Resposta correta="false">China</Resposta>
+		<Resposta correta="false">Coreia do Sul</Resposta>
+		<Resposta correta="false">Tailândia</Resposta>
+		<Resposta correta="true">Japão</Resposta>
+	</Pergunta>
+	<Pergunta id="80" tema="Cinema" nivel="2">
+		<Texto>Quem realizou Inception (2010)?</Texto>
+		<Resposta correta="false">David Fincher</Resposta>
+		<Resposta correta="true">Christopher Nolan</Resposta>
+		<Resposta correta="false">Martin Scorsese</Resposta>
+		<Resposta correta="false">Quentin Tarantino</Resposta>
+	</Pergunta>
+	<Pergunta id="81" tema="Cinema" nivel="3">
+		<Texto>Quem realizou Cidadão Kane (1941)?</Texto>
+		<Resposta correta="false">Billy Wilder</Resposta>
+		<Resposta correta="true">Orson Welles</Resposta>
+		<Resposta correta="false">John Ford</Resposta>
+		<Resposta correta="false">Alfred Hitchcock</Resposta>
+	</Pergunta>
+	<Pergunta id="82" tema="Cinema" nivel="3">
+		<Texto>Qual foi o primeiro filme a vencer o Óscar de Melhor Filme na cerimónia inaugural de 1929?</Texto>
+		<Resposta correta="false">Sunrise</Resposta>
+		<Resposta correta="false">Metropolis</Resposta>
+		<Resposta correta="false">The Jazz Singer</Resposta>
+		<Resposta correta="true">Wings</Resposta>
+	</Pergunta>
+	<Pergunta id="83" tema="Cinema" nivel="3">
+		<Texto>Quem realizou Os Sete Samurais (1954)?</Texto>
+		<Resposta correta="true">Akira Kurosawa</Resposta>
+		<Resposta correta="false">Hayao Miyazaki</Resposta>
+		<Resposta correta="false">Kenji Mizoguchi</Resposta>
+		<Resposta correta="false">Yasujiro Ozu</Resposta>
+	</Pergunta>
+	<Pergunta id="84" tema="Cinema" nivel="3">
+		<Texto>Quem compôs a banda sonora de O Bom, o Mau e o Vilão?</Texto>
+		<Resposta correta="true">Ennio Morricone</Resposta>
+		<Resposta correta="false">Hans Zimmer</Resposta>
+		<Resposta correta="false">Jerry Goldsmith</Resposta>
+		<Resposta correta="false">John Williams</Resposta>
+	</Pergunta>
+	<Pergunta id="85" tema="Cinema" nivel="3">
+		<Texto>Qual foi o primeiro filme em língua não inglesa a vencer o Óscar de Melhor Filme?</Texto>
+		<Resposta correta="true">Parasitas</Resposta>
+		<Resposta correta="false">Roma</Resposta>
+		<Resposta correta="false">Cinema Paradiso</Resposta>
+		<Resposta correta="false">Amour</Resposta>
+	</Pergunta>
+	<Pergunta id="86" tema="Cinema" nivel="3">
+		<Texto>Quem realizou 2001: Odisseia no Espaço?</Texto>
+		<Resposta correta="true">Stanley Kubrick</Resposta>
+		<Resposta correta="false">Ridley Scott</Resposta>
+		<Resposta correta="false">George Lucas</Resposta>
+		<Resposta correta="false">Steven Spielberg</Resposta>
+	</Pergunta>
+	<Pergunta id="87" tema="Cinema" nivel="3">
+		<Texto>Qual é o realizador português de Aniki-Bóbó (1942)?</Texto>
+		<Resposta correta="false">Paulo Rocha</Resposta>
+		<Resposta correta="true">Manoel de Oliveira</Resposta>
+		<Resposta correta="false">António Lopes Ribeiro</Resposta>
+		<Resposta correta="false">João César Monteiro</Resposta>
+	</Pergunta>
+	<Pergunta id="88" tema="Cinema" nivel="3">
+		<Texto>Em que ano estreou Casablanca nos Estados Unidos?</Texto>
+		<Resposta correta="false">1939</Resposta>
+		<Resposta correta="false">1945</Resposta>
+		<Resposta correta="true">1942</Resposta>
+		<Resposta correta="false">1950</Resposta>
+	</Pergunta>
+	<Pergunta id="89" tema="Cinema" nivel="3">
+		<Texto>Quem realizou o filme Metrópolis (1927)?</Texto>
+		<Resposta correta="false">F. W. Murnau</Resposta>
+		<Resposta correta="false">Ernst Lubitsch</Resposta>
+		<Resposta correta="true">Fritz Lang</Resposta>
+		<Resposta correta="false">Charlie Chaplin</Resposta>
+	</Pergunta>
+	<Pergunta id="90" tema="Cinema" nivel="3">
+		<Texto>Quem realizou A Viagem de Chihiro (2001)?</Texto>
+		<Resposta correta="false">Satoshi Kon</Resposta>
+		<Resposta correta="true">Hayao Miyazaki</Resposta>
+		<Resposta correta="false">Makoto Shinkai</Resposta>
+		<Resposta correta="false">Isao Takahata</Resposta>
+	</Pergunta>
+</Perguntas>
