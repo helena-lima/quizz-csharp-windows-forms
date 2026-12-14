@@ -36,9 +36,10 @@ O Quizz desafia o jogador em três temas — **Desporto, História e Cinema** �
 
 ## Como executar
 
-1. Abrir `Quizz.sln` no Visual Studio.
-2. Confirmar que o .NET Framework 4.7.2 está instalado.
-3. Compilar e executar o projeto `Quizz`.
+1. Descarregar o projeto completo: no GitHub, Code → Download ZIP (ou clonar o repositório).
+2. Na pasta extraída, abrir Quizz.sln no Visual Studio 
+3. Confirmar que o .NET Framework 4.7.2 está instalado.
+4. Compilar e executar o projeto `Quizz`.
 
 Os ficheiros `Perguntas.xml` e `Highscores.xml` são copiados para a pasta de saída durante a compilação.
 
